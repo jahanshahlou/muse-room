@@ -2,8 +2,6 @@
 
 ![Muse Room](banner.png)
 
-**سازنده: علی جهانشاهلو | Created by Ali Jahanshahlou**
-
 ## فارسی
 اتاق فسقلی یک فضای ایزومتریک سه‌بعدی و خانه‌عروسکی برای فسقلی، خانم فسقلی و دستیارکوچولو است.
 
@@ -23,3 +21,5 @@ Muse Room is an isometric 3D dollhouse room for Fesgheli, Khanom Fesgheli and Da
 - Skill library, play area, bed, tea and dance
 - Morning, day, sunset and night lighting
 - Interactive objects, guest picker, knock and note board
+
+<sub>Ali Jahanshahlou</sub>
